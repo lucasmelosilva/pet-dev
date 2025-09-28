@@ -1,7 +1,7 @@
 import { WhatsappLogoIcon } from "@phosphor-icons/react/dist/ssr"
 
-import heroDog from "../../../public/hero-dog.webp"
-import catImage from "../../../public/cat-hero.png"
+import heroDog from "@/../public/hero-dog.webp"
+import catImage from "@/../public/cat-hero.png"
 
 import Image from "next/image"
 
