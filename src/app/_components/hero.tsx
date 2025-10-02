@@ -33,8 +33,9 @@ export function Hero() {
 
             <div>
               <a
-                href="#"
+                href="https:wa.me/tel?text=Óla vim pelo site e gostaria de mais informações"
                 className="bg-green-500 px-5 py-2 rounded-md font-semibold flex items-center justify-center w-fit gap-2"
+                target="_blank"
               >
                 <WhatsappLogoIcon className="w-5 h-5" />
 
